@@ -47,13 +47,13 @@ A zero in glucose, blood pressure, skin fold, insulin or BMI means the value was
 
 5-fold cross-validation, repeated 10 times, on the 80% training split:
 
-| Model                  | Accuracy | ROC AUC | Brier score (lower is better) |
-|------------------------|----------|---------|-------------------------------|
-| Baseline (always "no") | 0.651    | 0.500   | 0.227                         |
-| **Logistic Regression**| **0.783**| **0.840**| **0.153**                    |
-| SVM                    | 0.766    | 0.831   | not computed                  |
-| KNN                    | 0.764    | 0.830   | 0.158                         |
-| Random Forest          | 0.763    | 0.835   | 0.156                         |
+| Model                   | Accuracy  | ROC AUC   | Brier score (lower is better) |
+| ----------------------- | --------- | --------- | ----------------------------- |
+| Baseline (always "no")  | 0.651     | 0.500     | 0.227                         |
+| **Logistic Regression** | **0.783** | **0.840** | **0.153**                     |
+| SVM                     | 0.766     | 0.831     | not computed                  |
+| KNN                     | 0.764     | 0.830     | 0.158                         |
+| Random Forest           | 0.763     | 0.835     | 0.156                         |
 
 The models are close. Logistic Regression was chosen because it scores at least as well as the others, gives usable probabilities and is easy to explain.
 
@@ -61,10 +61,10 @@ The models are close. Logistic Regression was chosen because it scores at least 
 
 154 patients not used for training. ROC AUC: 0.813.
 
-| Threshold         | Accuracy | Recall (cases caught) | Precision |
-|-------------------|----------|-----------------------|-----------|
-| 0.50 (default)    | 0.708    | 0.500                 | 0.600     |
-| 0.28 (screening)  | 0.727    | 0.833                 | 0.577     |
+| Threshold        | Accuracy | Recall (cases caught) | Precision |
+| ---------------- | -------- | --------------------- | --------- |
+| 0.50 (default)   | 0.708    | 0.500                 | 0.600     |
+| 0.28 (screening) | 0.727    | 0.833                 | 0.577     |
 
 The default threshold misses half of the diabetic patients. For screening, a missed case costs more than an extra blood test, so the threshold was chosen on the training data to catch about 80% of cases.
 
@@ -100,6 +100,6 @@ The default threshold misses half of the diabetic patients. For screening, a mis
 
 ## Limitations
 
-- Small dataset from a single population; results do not transfer to men or other groups.
+- Small dataset from a single population, results do not transfer to men or other groups.
 - Nearly half of the insulin values are missing.
 - The data is old and has not been validated clinically.
