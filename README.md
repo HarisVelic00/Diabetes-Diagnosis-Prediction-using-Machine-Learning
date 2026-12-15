@@ -66,7 +66,7 @@ The models are close. Logistic Regression was chosen because it scores at least 
 | 0.50 (default)   | 0.708    | 0.500                 | 0.600     |
 | 0.28 (screening) | 0.727    | 0.833                 | 0.577     |
 
-The default threshold misses half of the diabetic patients. For screening, a missed case costs more than an extra blood test, so the threshold was chosen on the training data to catch about 80% of cases.
+The default threshold misses half of the diabetic patients. For screening, a missed case costs more than an extra blood test, so the threshold was chosen on the training data to catch about 80% of cases (83% on the test patients).
 
 ![Confusion matrix, ROC curve and calibration](images/results.png)
 
