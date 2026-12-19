@@ -6,7 +6,11 @@ An interactive app that estimates the probability of diabetes from clinical meas
 
 [![Tests](https://github.com/HarisVelic00/Diabetes-Diagnosis-Prediction-using-Machine-Learning/actions/workflows/tests.yml/badge.svg)](https://github.com/HarisVelic00/Diabetes-Diagnosis-Prediction-using-Machine-Learning/actions/workflows/tests.yml)
 
-![App screenshot](images/app.png)
+<table>
+  <tr>
+    <td align="center"><img src="images/app.png" width="100%" alt="App screenshot"><br><sub>The app</sub></td>
+  </tr>
+</table>
 
 ## Features
 
@@ -16,7 +20,11 @@ An interactive app that estimates the probability of diabetes from clinical meas
 - **Screening simulation:** move the referral threshold and count cases caught, cases missed and false alarms.
 - **Model quality tab:** ROC and precision-recall curves for all four models, plus which measurements matter most.
 
-![Model quality tab](images/quality.png)
+<table>
+  <tr>
+    <td align="center"><img src="images/quality.png" width="100%" alt="Model quality tab"><br><sub>Model quality tab</sub></td>
+  </tr>
+</table>
 
 ## Quick start
 
@@ -68,7 +76,11 @@ The models are close. Logistic Regression was chosen because it scores at least 
 
 The default threshold misses half of the diabetic patients. For screening, a missed case costs more than an extra blood test, so the threshold was chosen on the training data to catch about 80% of cases (83% on the test patients).
 
-![Confusion matrix, ROC curve and calibration](images/results.png)
+<table>
+  <tr>
+    <td align="center"><img src="images/results.png" width="100%" alt="Confusion matrix, ROC curve and calibration"><br><sub>Confusion matrix, ROC curve and calibration</sub></td>
+  </tr>
+</table>
 
 ## Terms used
 
